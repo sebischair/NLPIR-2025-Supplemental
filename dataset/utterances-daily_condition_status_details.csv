@@ -1,0 +1,31 @@
+intent,class,utterance
+daily_condition_status_details,clear,Wie ist das Befinden des Patienten heute?
+daily_condition_status_details,clear,Gibt es Informationen zum täglichen Befinden?
+daily_condition_status_details,clear,Wie beschreibt der Patient sein Befinden heute?
+daily_condition_status_details,clear,Was zeigt das Tagesprotokoll zum Befinden?
+daily_condition_status_details,clear,Sind heute Auffälligkeiten im Befinden des Patienten aufgetreten?
+daily_condition_status_details,clear,Wie ist das Befinden laut den heutigen Messdaten?
+daily_condition_status_details,clear,Gibt es heute besondere Vorkommnisse im Befinden?
+daily_condition_status_details,clear,Wie schätzt der Patient sein heutiges Befinden ein?
+daily_condition_status_details,clear,Was sagen die heutigen Aufzeichnungen über das Befinden?
+daily_condition_status_details,clear,Gibt es Anzeichen für eine Veränderung im Befinden?
+daily_condition_status_details,clear,Wie ist das tägliche Befinden heute dokumentiert?
+daily_condition_status_details,clear,Was ergibt sich aus den heutigen Gesundheitsdaten zum Befinden?
+daily_condition_status_details,clear,Gibt es heute Auffälligkeiten im Tagesprotokoll zum Befinden?
+daily_condition_status_details,clear,Wie ist das Befinden des Patienten heute Morgen gewesen?
+daily_condition_status_details,clear,Was zeigen die heutigen Ergebnisse zum Befinden?
+daily_condition_status_details,ambiguous,Sind heute irgendwelche Auffälligkeiten beim Patienten aufgetreten?
+daily_condition_status_details,ambiguous,Sind heute Beschwerden gemeldet worden?
+daily_condition_status_details,ambiguous,Wurde heute etwas zum Zustand des Patienten vermerkt?
+daily_condition_status_details,ambiguous,Hat der Patient heute Symptome erwähnt?
+daily_condition_status_details,ambiguous,Gibt es aktuelle Informationen zum heutigen Zustand?
+daily_condition_status_details,ambiguous,Gibt es heute neue Einträge im Tagesprotokoll?
+daily_condition_status_details,ambiguous,Wurden heute Besonderheiten dokumentiert?
+daily_condition_status_details,ambiguous,Gibt es Hinweise auf Veränderungen im Gesundheitszustand?
+daily_condition_status_details,ambiguous,Wurde heute eine Veränderung des Zustands beschrieben?
+daily_condition_status_details,ambiguous,Gibt es aktuelle Notizen zum heutigen Verlauf?
+daily_condition_status_details,ambiguous,Wie fühlt sich der Patient?
+daily_condition_status_details,ambiguous,Hat die Patientin heute Beschwerden?
+daily_condition_status_details,ambiguous,Hat sich der Patient heute anders als sonst geäußert?
+daily_condition_status_details,ambiguous,Zeige mir den Gesundheitszustand des Patienten heute.
+daily_condition_status_details,ambiguous,Was findet sich zum heutigen Zustand des Patienten?

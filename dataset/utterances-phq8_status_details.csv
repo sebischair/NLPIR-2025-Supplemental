@@ -1,0 +1,31 @@
+intent,class,utterance
+phq8_status_details,clear,Wie ist der aktuelle PHQ8-Score des Patienten?
+phq8_status_details,clear,Was ist der letzte bekannte PHQ8-Wert?
+phq8_status_details,clear,Gib mir den PHQ8-Status des Patienten.
+phq8_status_details,clear,Wie sehen die PHQ8-Ergebnisse des Patienten aus?
+phq8_status_details,clear,Was ist der PHQ8-Score bei der letzten Untersuchung?
+phq8_status_details,clear,Zeige den aktuellen PHQ8-Status der Patientin.
+phq8_status_details,clear,Wie lautet der PHQ8-Wert des Patienten?
+phq8_status_details,clear,Was ist der letzte PHQ8-Score?
+phq8_status_details,clear,Wie ist der PHQ8-Score des Patienten heute?
+phq8_status_details,clear,Was ist der aktuelle PHQ8-Wert des Patienten?
+phq8_status_details,clear,Zeige mir den PHQ8-Status.
+phq8_status_details,clear,Erzähle mir etwas über PHQ8.
+phq8_status_details,clear,Wie sehen die aktuellen PHQ8-Ergebnisse aus?
+phq8_status_details,clear,Zeige den PHQ8-Score des Patienten.
+phq8_status_details,clear,Wie lautet der aktuelle PHQ8-Score?
+phq8_status_details,ambiguous,Wirkt der Patient antriebslos oder energielos?
+phq8_status_details,ambiguous,Gibt es Hinweise auf Interessenverlust im Alltag?
+phq8_status_details,ambiguous,Wie ist die Stimmung des Patienten in letzter Zeit?
+phq8_status_details,ambiguous,Hat der Patient über Schlafstörungen berichtet?
+phq8_status_details,ambiguous,Wirken sich die Beschwerden auf Konzentration oder Aufmerksamkeit aus?
+phq8_status_details,ambiguous,Gibt es Veränderungen beim Appetit oder Essverhalten?
+phq8_status_details,ambiguous,Wie häufig treten Gefühle von Traurigkeit auf?
+phq8_status_details,ambiguous,Fällt es dem Patienten schwer Freude zu empfinden?
+phq8_status_details,ambiguous,Wie belastend sind die Symptome im Alltag?
+phq8_status_details,ambiguous,Gibt es Hinweise auf innere Leere oder Hoffnungslosigkeit?
+phq8_status_details,ambiguous,Hat der Patient Schwierigkeiten morgens aufzustehen?
+phq8_status_details,ambiguous,Kommt es zu Grübelneigung oder vermindertem Selbstwertgefühl?
+phq8_status_details,ambiguous,Wie oft fühlt sich der Patient erschöpft?
+phq8_status_details,ambiguous,Hat sich die Motivation im Vergleich zum letzten Besuch verändert?
+phq8_status_details,ambiguous,Gibt es Gedanken dass das Leben nicht lebenswert ist?

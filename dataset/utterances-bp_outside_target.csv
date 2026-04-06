@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_outside_target,clear,Lag der systolische Blutdruck des Patienten in den letzten 3 Monaten über 140 mmHg?
+bp_outside_target,clear,Gab es diastolische Blutdruckmessungen die unter 80 mmHg lagen?
+bp_outside_target,clear,Waren die Blutdruckwerte des Patienten außerhalb des Zielbereichs in den letzten 6 Monaten?
+bp_outside_target,clear,Hat der Patient in den letzten 2 Monaten systolische Blutdruckmessungen über 130 mmHg gehabt?
+bp_outside_target,clear,Lag der diastolische Blutdruck unter dem Zielwert in den letzten Monaten?
+bp_outside_target,clear,Hatte der Patient diastolische Blutdruckmessungen unter 70 mmHg in den letzten 4 Wochen?
+bp_outside_target,clear,Waren die systolischen Blutdruckmessungen in den letzten 12 Monaten höher als 120 mmHg?
+bp_outside_target,clear,Gab es Blutdruckmessungen die außerhalb des Zielbereichs lagen?
+bp_outside_target,clear,Lag der systolische Blutdruck des Patienten über 135 mmHg in den letzten 3 Monaten?
+bp_outside_target,clear,Hatte der Patient in den letzten Monaten diastolische Blutdruckwerte unter 60 mmHg?
+bp_outside_target,clear,Waren die Blutdruckmessungen des Patienten in den letzten 6 Wochen außerhalb des Ziels?
+bp_outside_target,clear,Gab es diastolische Blutdruckmessungen unter 80 mmHg in den letzten 6 Wochen?
+bp_outside_target,clear,Lag der diastolische Blutdruck unter 65 mmHg in den letzten 4 Monaten?
+bp_outside_target,clear,Hatte der Patient Blutdruckmessungen außerhalb des Zielbereichs in den letzten 9 Monaten?
+bp_outside_target,clear,Gab es in den letzten Monaten systolische Blutdruckmessungen die höher als 140 mmHg waren?
+bp_outside_target,ambiguous,Blutdruckmessungen außerhalb des Ziels in letzter Zeit?
+bp_outside_target,ambiguous,Wie oft lag der Blutdruck außerhalb des Zielbereichs?
+bp_outside_target,ambiguous,Gibt es Blutdruckwerte die nicht im Zielbereich liegen?
+bp_outside_target,ambiguous,Blutdruckmessungen in den letzten Monaten außerhalb des Ziels?
+bp_outside_target,ambiguous,Diastolischer Blutdruck unter dem Zielwert aber wann genau?
+bp_outside_target,ambiguous,Wie viele Blutdruckmessungen waren außerhalb des Zielbereichs?
+bp_outside_target,ambiguous,Systolische Werte über dem Ziel in letzter Zeit?
+bp_outside_target,ambiguous,Diastolischer Blutdruck zu niedrig?
+bp_outside_target,ambiguous,Wie lange lagen die Blutdruckmessungen außerhalb des Ziels?
+bp_outside_target,ambiguous,Diastolischer Blutdruck unter dem Ziel ist das korrekt?
+bp_outside_target,ambiguous,Blutdruckwerte außerhalb des Zielbereichs in letzter Zeit aufgetreten?
+bp_outside_target,ambiguous,Diastolische Werte unter dem Zielwert aber wie oft?
+bp_outside_target,ambiguous,Blutdruckmessungen außerhalb des Zielbereichs können Sie das bestätigen?
+bp_outside_target,ambiguous,Systolischer Blutdruck über dem Zielwert aber wann?
+bp_outside_target,ambiguous,Liegen Blutdruckmessungen außerhalb des Zielbereichs vor?

@@ -1,0 +1,31 @@
+intent,class,utterance
+gad7_status_details,clear,Wie ist der GAD7-Status des Patienten?
+gad7_status_details,clear,Was ist der aktuelle GAD7-Wert?
+gad7_status_details,clear,Zeige den letzten GAD7-Score des Patienten an.
+gad7_status_details,clear,Wie sehen die GAD7-Ergebnisse des Patienten aus?
+gad7_status_details,clear,Was ist der GAD7-Status bei der letzten Untersuchung?
+gad7_status_details,clear,Gib mir den GAD7-Score des Patienten.
+gad7_status_details,clear,Wie lautet der aktuelle GAD7-Wert des Patienten?
+gad7_status_details,clear,Was ist das Ergebnis des GAD7-Tests?
+gad7_status_details,clear,Wie ist der GAD7-Status bei diesem Patienten?
+gad7_status_details,clear,Was ist der letzte GAD7-Wert des Patienten?
+gad7_status_details,clear,Wie sind die GAD7-Ergebnisse bei der letzten Kontrolle?
+gad7_status_details,clear,Was ist der aktuelle Stand des GAD7-Tests?
+gad7_status_details,clear,Zeige mir die GAD7-Ergebnisse.
+gad7_status_details,clear,Was ist das letzte GAD7-Ergebnis?
+gad7_status_details,clear,Zeige den GAD7-Status des Patienten an.
+gad7_status_details,ambiguous,Wie ausgeprägt ist die aktuelle Angstbelastung des Patienten?
+gad7_status_details,ambiguous,Gibt es Hinweise auf anhaltende Sorgen oder übermäßige Besorgtheit?
+gad7_status_details,ambiguous,Hat der Patient in letzter Zeit vermehrt Unruhe oder Anspannung berichtet?
+gad7_status_details,ambiguous,Wie häufig treten Nervosität oder Reizbarkeit derzeit auf?
+gad7_status_details,ambiguous,Wirken sich Sorgen spürbar auf den Alltag des Patienten aus?
+gad7_status_details,ambiguous,Gibt es Konzentrationsschwierigkeiten aufgrund von Grübeln?
+gad7_status_details,ambiguous,Wie ist die Schlafqualität in Bezug auf Sorgen oder Anspannung?
+gad7_status_details,ambiguous,Seit wann bestehen die beschriebenen Sorgen durchgehend?
+gad7_status_details,ambiguous,Hat der Patient das Gefühl die Sorgen schlecht kontrollieren zu können?
+gad7_status_details,ambiguous,Gibt es körperliche Angstsymptome wie innere Unruhe oder Herzklopfen?
+gad7_status_details,ambiguous,Wie stark fühlt sich der Patient tagsüber angespannt?
+gad7_status_details,ambiguous,Kommt es zu Vermeidungsverhalten wegen Befürchtungen?
+gad7_status_details,ambiguous,Bitte gib eine kurze Einschätzung zur allgemeinen Angstlage des Patienten.
+gad7_status_details,ambiguous,Hat sich die Angstbelastung im Vergleich zum letzten Besuch verändert?
+gad7_status_details,ambiguous,Gibt es aktuelle Hinweise auf übermäßige Sorgen in mehreren Lebensbereichen?

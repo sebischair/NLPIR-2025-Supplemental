@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_list_values,clear,Liste alle systolischen Blutdruckmessungen der letzten Woche auf.
+bp_list_values,clear,Zeige alle diastolischen Messungen im letzten Monat an.
+bp_list_values,clear,Kannst du alle Pulsmessungen des letzten Jahres auflisten?
+bp_list_values,clear,Gib alle Blutdruckmessungen des Patienten für den letzten Monat aus.
+bp_list_values,clear,Liste die diastolischen Blutdruckwerte der letzten Woche auf.
+bp_list_values,clear,Gib die Pulsfrequenz des Patienten für das letzte Jahr aus.
+bp_list_values,clear,Zeige alle systolischen Messungen der letzten 2 Wochen an.
+bp_list_values,clear,Kannst du die diastolischen Werte der letzten 6 Monate auflisten?
+bp_list_values,clear,Gib die systolischen Blutdruckmessungen für das letzte Quartal aus.
+bp_list_values,clear,Zeige die Puls Messungen der letzten 4 Wochen an.
+bp_list_values,clear,Liste die diastolischen Blutdruckwerte des Patienten für die letzten 12 Monate auf.
+bp_list_values,clear,Gib die Blutdruckmessungen des letzten Halbjahres aus.
+bp_list_values,clear,Liste die Pulsfrequenz des Patienten für die letzten 3 Monate auf.
+bp_list_values,clear,Gib die systolischen Blutdruckwerte für das letzte Jahr aus.
+bp_list_values,clear,Zeige die Blutdruckmessungen des Patienten für die letzten 2 Monate an.
+bp_list_values,ambiguous,Kannst du die diastolischen Messungen von neuerdings auflisten?
+bp_list_values,ambiguous,Zeige die letzten Messungen.
+bp_list_values,ambiguous,Gib mir die Werte für den Blutdruck.
+bp_list_values,ambiguous,Liste die Blutmessungen auf.
+bp_list_values,ambiguous,Ich benötige die systolischen und diastolischen Werte für die letzte Zeit.
+bp_list_values,ambiguous,Kannst du die Blutwerte auflisten?
+bp_list_values,ambiguous,Ich will die Blutdruckwerte sehen.
+bp_list_values,ambiguous,Gib die Messungen für den Blutdruck aus.
+bp_list_values,ambiguous,Zeige die letzten Blutdruckmessungen an.
+bp_list_values,ambiguous,Liste die diastolischen Werte der letzten Zeit auf.
+bp_list_values,ambiguous,Ich brauche viele Daten für den Blutdruck.
+bp_list_values,ambiguous,Hast du die Pulsmessungen für den letzten Zeitraum?
+bp_list_values,ambiguous,Kannst du die Blutdruckwerte auflisten?
+bp_list_values,ambiguous,Ich benötige die Informationen über den Blutdruck.
+bp_list_values,ambiguous,Gib die Werte für die letzte Periode aus.

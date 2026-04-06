@@ -1,0 +1,31 @@
+intent,class,utterance
+basic_user_info,clear,Wer ist der aktuelle Patient?
+basic_user_info,clear,Kann ich die Stammdaten des Patienten sehen?
+basic_user_info,clear,Gib mir die Daten des Patienten.
+basic_user_info,clear,Wie heißt der Patient?
+basic_user_info,clear,Welcher Patient ist das?
+basic_user_info,clear,Wer ist der Patient in diesem Fall?
+basic_user_info,clear,Kannst du mir die Patientendaten geben?
+basic_user_info,clear,Ich brauche die Informationen über den Patienten.
+basic_user_info,clear,Wie lauten die Stammdaten des Patienten?
+basic_user_info,clear,Kann ich die Patienteninformationen haben?
+basic_user_info,clear,Wer ist der Patient um den es geht?
+basic_user_info,clear,Ich benötige die Informationen über den aktuellen Patienten.
+basic_user_info,clear,Kannst du die Patienteninformationen anzeigen?
+basic_user_info,clear,Ich will die Daten des aktuellen Patienten sehen.
+basic_user_info,clear,Kann ich die Patientenstammdaten einsehen?
+basic_user_info,ambiguous,Ich will wissen wer da ist.
+basic_user_info,ambiguous,Kannst du mir mehr über den Fall erzählen?
+basic_user_info,ambiguous,Ich benötige Details.
+basic_user_info,ambiguous,Wer ist das?
+basic_user_info,ambiguous,Ich brauche mehr Kontext.
+basic_user_info,ambiguous,Wer ist involviert?
+basic_user_info,ambiguous,Ich will die Patientenakte einsehen.
+basic_user_info,ambiguous,Was ist mit dem Patienten?
+basic_user_info,ambiguous,Kannst du mir helfen mehr zu erfahren?
+basic_user_info,ambiguous,Ich benötige mehr Informationen über den Fall.
+basic_user_info,ambiguous,Wer ist das eigentlich?
+basic_user_info,ambiguous,Kann ich mehr über die Person erfahren?
+basic_user_info,ambiguous,Ich will wissen was los ist.
+basic_user_info,ambiguous,Kannst du mir mehr erzählen?
+basic_user_info,ambiguous,Kannst du mir Details geben?

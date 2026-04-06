@@ -1,0 +1,101 @@
+﻿intent,class,utterance
+NO_INTENT,no_match,Welche Medikamente nimmt der Patient derzeit ein?
+NO_INTENT,no_match,Wann ist der nächste Termin für eine Laborabnahme geplant?
+NO_INTENT,no_match,Wie ist der aktuelle Impfstatus des Patienten?
+NO_INTENT,no_match,Gibt es bekannte Allergien bei dem Patienten?
+NO_INTENT,no_match,Wie lautet die Adresse des Patienten?
+NO_INTENT,no_match,Wer ist der zuständige Hausarzt des Patienten?
+NO_INTENT,no_match,Welche Bildgebungsverfahren wurden bisher durchgeführt?
+NO_INTENT,no_match,Gibt es eine Patientenverfügung?
+NO_INTENT,no_match,Wie ist der Sozialstatus des Patienten?
+NO_INTENT,no_match,Wer sind die Kontaktpersonen des Patienten?
+NO_INTENT,no_match,Wann wurde der Patient zuletzt stationär behandelt?
+NO_INTENT,no_match,Welche Medikation wurde bei der letzten Visite geändert?
+NO_INTENT,no_match,Gibt es eine Überweisung zum Facharzt?
+NO_INTENT,no_match,Wie ist der aktuelle Stand bezüglich der Einwilligungen?
+NO_INTENT,no_match,Wann ist die nächste geplante Visite?
+NO_INTENT,no_match,Gibt es Anzeichen für eine Wundinfektion?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Wundheilung?
+NO_INTENT,no_match,Welche Laborwerte sind auffällig?
+NO_INTENT,no_match,Gibt es eine Liste der aktuellen Medikation?
+NO_INTENT,no_match,Wie ist die telefonische Erreichbarkeit des Patienten?
+NO_INTENT,no_match,Gibt es einen Betreuer oder Vormund für den Patienten?
+NO_INTENT,no_match,Wie ist der Familienstand des Patienten?
+NO_INTENT,no_match,Gibt es eine Patientenakte auf Papier?
+NO_INTENT,no_match,Wie ist die Adresse der Angehörigen?
+NO_INTENT,no_match,Gibt es einen Notfallkontakt?
+NO_INTENT,no_match,Wie ist die berufliche Situation des Patienten?
+NO_INTENT,no_match,Gibt es eine vorliegende Schweigepflichtentbindung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Pflege?
+NO_INTENT,no_match,Gibt es eine Überweisung zur Physiotherapie?
+NO_INTENT,no_match,Wie ist der Stand der Diagnostik?
+NO_INTENT,no_match,Gibt es eine vorliegende Diagnose?
+NO_INTENT,no_match,Wie ist die Prognose für den Patienten?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Reha-Maßnahme?
+NO_INTENT,no_match,Wie ist der Stand der Entlassplanung?
+NO_INTENT,no_match,Gibt es eine vorliegende Einweisung zum stationären Aufenthalt?
+NO_INTENT,no_match,Wie ist die aktuelle Versorgung zu Hause?
+NO_INTENT,no_match,Gibt es eine Liste der verordneten Heilmittel?
+NO_INTENT,no_match,Wie ist die aktuelle Medikation im Überblick?
+NO_INTENT,no_match,Gibt es eine vorliegende Arbeitsunfähigkeitsbescheinigung?
+NO_INTENT,no_match,Wie ist der Stand der Kommunikation mit den Angehörigen?
+NO_INTENT,no_match,Gibt es eine vorliegende Betreuungsverfügung?
+NO_INTENT,no_match,Wie ist der Stand der sozialmedizinischen Beurteilung?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Ernährungsberatung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Gesundheitsvorsorge?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Operationen?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Nachsorge?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine psychologische Betreuung?
+NO_INTENT,no_match,Wie ist der Stand der Koordination mit anderen Leistungserbringern?
+NO_INTENT,no_match,Gibt es eine vorliegende Verordnung für häusliche Krankenpflege?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der medizinischen Rehabilitation?
+NO_INTENT,no_match,Gibt es eine Liste der bekannten Risikofaktoren?
+NO_INTENT,no_match,Wie ist der Stand der Früherkennungsmaßnahmen?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Impfberatung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Gesundheitsförderung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Rehabilitationsmaßnahmen?
+NO_INTENT,no_match,Wie ist der Stand der palliativen Versorgung?
+NO_INTENT,no_match,Gibt es eine vorliegende Anordnung für eine Notfallbehandlung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Notfallplanung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Notfallmaßnahmen?
+NO_INTENT,no_match,Wie ist der Stand der Kommunikation mit anderen Behandlern?
+NO_INTENT,no_match,Gibt es eine vorliegende Überweisung zur spezialisierten Versorgung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der sektorenübergreifenden Versorgung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten ambulanten Operationen?
+NO_INTENT,no_match,Wie ist der Stand der postoperativen Versorgung?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine weiterführende Diagnostik?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der medizinischen Dokumentation?
+NO_INTENT,no_match,Gibt es eine Liste der bekannten Nebendiagnosen?
+NO_INTENT,no_match,Wie ist der Stand der Kodierung der Diagnosen?
+NO_INTENT,no_match,Gibt es eine vorliegende Anfrage für eine Zweitmeinung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Zweitmeinungsbildung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten therapeutischen Maßnahmen?
+NO_INTENT,no_match,Wie ist der Stand der therapeutischen Planung?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Anpassung der Medikation?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Arzneimitteltherapiesicherheit?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Kontrolluntersuchungen?
+NO_INTENT,no_match,Wie ist der Stand der Früherkennung von Komplikationen?
+NO_INTENT,no_match,Gibt es eine vorliegende Überweisung zur stationären Rehabilitation?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Rehabilitation?
+NO_INTENT,no_match,Gibt es eine Liste der bekannten Komorbiditäten?
+NO_INTENT,no_match,Wie ist der Stand der Versorgung bei Komorbiditäten?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Änderung der Lebensgewohnheiten?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Gesundheitsbildung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Schulungen?
+NO_INTENT,no_match,Wie ist der Stand der Selbstmanagementförderung?
+NO_INTENT,no_match,Gibt es eine vorliegende Verordnung für medizinische Hilfsmittel?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Hilfsmittelversorgung?
+NO_INTENT,no_match,Gibt es eine Liste der bekannten Unverträglichkeiten?
+NO_INTENT,no_match,Wie ist der Stand der allergologischen Diagnostik?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Desensibilisierung?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Impfberatung?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Impfungen?
+NO_INTENT,no_match,Wie ist der Stand der Reiseimpfberatung?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine prophylaktische Maßnahme?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Prophylaxe?
+NO_INTENT,no_match,Gibt es eine Liste der bekannten Risiken?
+NO_INTENT,no_match,Wie ist der Stand der Risikobewertung?
+NO_INTENT,no_match,Gibt es eine Empfehlung für eine Risikomanagementmaßnahme?
+NO_INTENT,no_match,Wie ist der aktuelle Stand der Notfallvorsorge?
+NO_INTENT,no_match,Gibt es eine Liste der durchgeführten Notfallübungen?
+NO_INTENT,no_match,Wie ist der Stand der Qualitätssicherung in der Versorgung?

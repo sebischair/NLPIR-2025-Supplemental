@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_outlier_details,clear,Gibt es auffällige Blutdruckwerte in der letzten Woche?
+bp_outlier_details,clear,Sind in den letzten drei Monaten außergewöhnliche systolische Blutdruckmessungen aufgezeichnet worden?
+bp_outlier_details,clear,Bitte zeige alle ungewöhnlich hohen diastolischen Blutdruckwerte der letzten vier Wochen.
+bp_outlier_details,clear,Wurden in den letzten sechs Monaten Blutdruckmessungen registriert außerhalb des Normalbereichs?
+bp_outlier_details,clear,Gibt es Hinweise auf abnormale Blutdruckwerte in den letzten 30 Tagen?
+bp_outlier_details,clear,Bitte listen Sie alle außergewöhnlichen Blutdruckwerte der letzten zwei Monate auf.
+bp_outlier_details,clear,Wurden in letzter Zeit Blutdruckwerte gemessen die als Ausreißer gelten?
+bp_outlier_details,clear,Gibt es in den letzten 60 Tagen Blutdruckmessungen die von der Norm abweichen?
+bp_outlier_details,clear,Sind in den letzten drei Monaten Blutdruckwerte registriert worden die als ungewöhnlich hoch oder niedrig einzustufen sind?
+bp_outlier_details,clear,Bitte geben Sie Auskunft über alle außergewöhnlichen systolischen Blutdruckmessungen der letzten Woche.
+bp_outlier_details,clear,Gibt es in den letzten vier Wochen diastolische Blutdruckwerte die außerhalb des Normalbereichs liegen?
+bp_outlier_details,clear,Wurden in den letzten Monaten Blutdruckmessungen aufgezeichnet die als Ausreißer zu betrachten sind?
+bp_outlier_details,clear,Bitte zeigen Sie alle Blutdruckmessungen der letzten 90 Tage die als ungewöhnlich zu bezeichnen sind.
+bp_outlier_details,clear,Gibt es Hinweise auf außergewöhnliche Blutdruckwerte in der jüngsten Vergangenheit?
+bp_outlier_details,clear,Sind in den letzten zwei Monaten Blutdruckwerte registriert worden die als anormal zu betrachten sind?
+bp_outlier_details,ambiguous,Gibt es etwas das ich über die Blutdruckmessungen wissen sollte?
+bp_outlier_details,ambiguous,Gibt es Anzeichen für Probleme mit dem Blutdruck?
+bp_outlier_details,ambiguous,Gibt es Auffälligkeiten bei den Blutdruckmessungen?
+bp_outlier_details,ambiguous,Sind in letzter Zeit ungewöhnliche Blutdruckwerte festgestellt worden?
+bp_outlier_details,ambiguous,Gibt es irgendwelche Bedenken bezüglich der Blutdruckmessungen?
+bp_outlier_details,ambiguous,Gibt es Probleme mit dem Blutdruck?
+bp_outlier_details,ambiguous,Gibt es Anzeichen für Blutdruckprobleme?
+bp_outlier_details,ambiguous,Blutdruckwerte in Ordnung in letzter Zeit?
+bp_outlier_details,ambiguous,Sind die Blutdruckwerte besorgniserregend?
+bp_outlier_details,ambiguous,Gibt es Auffälligkeiten bei den Blutdaten?
+bp_outlier_details,ambiguous,Sollte man sich wegen der Blutdruckwerte Sorgen machen?
+bp_outlier_details,ambiguous,Sind Blutdruckwerte ungewöhnlich?
+bp_outlier_details,ambiguous,Sind die Blutdruckdaten irgendwie auffällig?
+bp_outlier_details,ambiguous,Auffällige Blutdruckwerte?
+bp_outlier_details,ambiguous,Gibt es nicht gut aussehende Blutdruckmessungen?

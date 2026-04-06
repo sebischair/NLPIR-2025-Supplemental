@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_current_status,clear,Wie ist der aktuelle Blutdruck des Patienten?
+bp_current_status,clear,Was ist die letzte aufgezeichnete Blutdruckmessung?
+bp_current_status,clear,Wie hoch ist der Blutdruck jetzt?
+bp_current_status,clear,Was zeigt die neueste Blutdruckmessung an?
+bp_current_status,clear,Wie ist der Blutdruck zurzeit?
+bp_current_status,clear,Wie lautet der aktuelle Blutdruckwert?
+bp_current_status,clear,Was ist der letzte gemessene Blutdruck?
+bp_current_status,clear,Kann der aktuelle Blutdruck des Patienten genannt werden?
+bp_current_status,clear,Wie ist der momentane Blutdruck?
+bp_current_status,clear,Was ist der neueste Wert für den Blutdruck?
+bp_current_status,clear,Wie hoch ist der aktuelle Blutdruck?
+bp_current_status,clear,Was ist die aktuelle Blutdruckmessung?
+bp_current_status,clear,Gibt es einen neuen Blutdruckwert?
+bp_current_status,clear,Kann die neueste Blutdruckmessung mitgeteilt werden?
+bp_current_status,clear,Was zeigt der aktuelle Blutdruck an?
+bp_current_status,ambiguous,Gibt es etwas Neues zum Blutdruck?
+bp_current_status,ambiguous,Wie ist der Zustand des Blutdrucks?
+bp_current_status,ambiguous,Blutdruck aktuell?
+bp_current_status,ambiguous,Wie ist der Blutdruck?
+bp_current_status,ambiguous,Gibt es Updates zum Blutdruck?
+bp_current_status,ambiguous,Wie hoch ist er jetzt?
+bp_current_status,ambiguous,Kann man den Blutdruck überprüfen?
+bp_current_status,ambiguous,Gibt es neue Messungen?
+bp_current_status,ambiguous,Blutdruck jetzt?
+bp_current_status,ambiguous,Was ist los mit dem Blutdruck?
+bp_current_status,ambiguous,Gibt es Informationen zum Blutdruck?
+bp_current_status,ambiguous,Gibt es neue Informationen zum Blutdruck?
+bp_current_status,ambiguous,Wie ist die Situation bezüglich des Blutdrucks?
+bp_current_status,ambiguous,Was ist mit dem Blutdruck?
+bp_current_status,ambiguous,Wie sieht es mit dem Blutdruck aus?

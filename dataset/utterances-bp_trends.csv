@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_trends,clear,Wie hat sich der Blutdruck des Patienten über die letzten 5 Jahre entwickelt?
+bp_trends,clear,Zeige den Trend für den diastolischen Blutdruck der Patientin.
+bp_trends,clear,Wie verlief der Blutdrucktrend seit dem 1. Januar 2020?
+bp_trends,clear,Gib den systolischen Blutdrucktrend der letzten 3 Monate wieder.
+bp_trends,clear,Zeige die Blutdrucktrends seit der letzten Untersuchung.
+bp_trends,clear,Wie ist der Trend für den Blutdruck in den letzten 6 Monaten?
+bp_trends,clear,Gib den Verlauf des diastolischen Blutdrucks der letzten 2 Jahre wieder.
+bp_trends,clear,Wie hat sich der systolische Blutdruck in den letzten 12 Monaten entwickelt?
+bp_trends,clear,Zeige den Blutdrucktrend seit der ersten Aufzeichnung.
+bp_trends,clear,Wie verlief der diastolische Blutdruck in den letzten 9 Monaten?
+bp_trends,clear,Gib den Trend für den systolischen Blutdruck der letzten 4 Jahre wieder.
+bp_trends,clear,Wie hat sich der Blutdruck des Patienten seit der letzten Medikamenteneinnahme verändert?
+bp_trends,clear,Zeige den Blutdrucktrend für die letzten 18 Monate.
+bp_trends,clear,Wie ist der Trend für den diastolischen Blutdruck seit dem 15. Juni 2022?
+bp_trends,clear,Gib den systolischen Blutdrucktrend seit Beginn der Behandlung wieder.
+bp_trends,ambiguous,Blutdruckverlauf bitte.
+bp_trends,ambiguous,Wie steht es um die Blutdruckentwicklung?
+bp_trends,ambiguous,Ich brauche Infos zum Blutdruck im Verlauf.
+bp_trends,ambiguous,Blutdruckwerte im Verlauf vorhanden?
+bp_trends,ambiguous,Hast du den Überblick über den Blutdruck des letzten Jahres im Verlauf?
+bp_trends,ambiguous,Blutdruckangaben über Zeit bitte.
+bp_trends,ambiguous,Wie sieht die Blutdruckübersicht aus?
+bp_trends,ambiguous,Was sagen die Blutdruckdaten der letzten Zeit?
+bp_trends,ambiguous,Wie haben sich die Blutdruckwerte im Allgemeinen entwickelt?
+bp_trends,ambiguous,Kannst du mir einen allgemeinen Eindruck zum Blutdruck geben?
+bp_trends,ambiguous,Ich möchte eine Übersicht über den Blutdruck haben.
+bp_trends,ambiguous,Wie sieht es insgesamt mit dem Blutdruck aus?
+bp_trends,ambiguous,Gibt es Informationen zum bisherigen Blutdruckverlauf?
+bp_trends,ambiguous,Blutdruckdaten zusammengefasst bitte.
+bp_trends,ambiguous,Wie ordnen sich die Blutdruckwerte der letzten Monate ein?

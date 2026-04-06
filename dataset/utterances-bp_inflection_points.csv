@@ -1,0 +1,31 @@
+intent,class,utterance
+bp_inflection_points,clear,Wie sehen die Inflektionspunkte im diastolischen Blutdruck des Patienten aus?
+bp_inflection_points,clear,Gibt es auffällige Wendepunkte im systolischen Blutdruck des Patienten?
+bp_inflection_points,clear,Kann man die Inflektionspunkte im Blutdrucktrend des Patienten identifizieren?
+bp_inflection_points,clear,Sind Inflektionspunkte im diastolischen Blutdruck des Patienten vorhanden?
+bp_inflection_points,clear,Welche Wendepunkte zeigt der diastolische Blutdruck des Patienten im letzten Jahr auf?
+bp_inflection_points,clear,Sind Inflektionspunkte im Blutdrucktrend des Patienten erkennbar?
+bp_inflection_points,clear,Wie sehen die Wendepunkte im systolischen Blutdruck aus?
+bp_inflection_points,clear,Was sind die wichtigsten Inflektionspunkte im Blutdrucktrend?
+bp_inflection_points,clear,Gibt es auffällige Wendepunkte in den Blutdruckmessungen?
+bp_inflection_points,clear,Wie sehen die Blutdruckdaten im Hinblick auf Inflektionspunkte aus?
+bp_inflection_points,clear,Gab es signifikante Wendepunkte in den systolischen Blutdruckmessungen?
+bp_inflection_points,clear,Gibt es erkennbare Muster oder Wendepunkte im Blutdruck?
+bp_inflection_points,clear,Wie sehen die Trends und Wendepunkte im Blutdruck aus?
+bp_inflection_points,clear,Gibt es nennenswerte Inflektionspunkte im Blutdruckverlauf?
+bp_inflection_points,clear,Sind Wendepunkte im Verlauf erkennbar?
+bp_inflection_points,ambiguous,Sind Veränderungen im Blutdrucktrend erkennbar?
+bp_inflection_points,ambiguous,Könnten sich im systolischen Blutdruck zuletzt signifikante Veränderungen angedeutet haben?
+bp_inflection_points,ambiguous,Gibt es auffällige Veränderungen im diastolischen Blutdruck?
+bp_inflection_points,ambiguous,Sind die Blutdruckmessungen konstant oder gibt es Schwankungen?
+bp_inflection_points,ambiguous,Was sind die markantesten Veränderungen im Blutdruck?
+bp_inflection_points,ambiguous,Gibt es nennenswerte Änderungen im Blutdruckverlauf?
+bp_inflection_points,ambiguous,Sind Veränderungen im Trend des Pulsdrucks erkennbar?
+bp_inflection_points,ambiguous,Zeigen sich Veränderungen im Blutdruckmuster des Patienten?
+bp_inflection_points,ambiguous,Gab es bemerkenswerte Änderungen im diastolischen Blutdruck in letzter Zeit?
+bp_inflection_points,ambiguous,Gibt es signifikante Veränderungen im Blutdruckverlauf des Patienten?
+bp_inflection_points,ambiguous,Gibt es signifikante Änderungen im Blutdrucktrend des Patienten?
+bp_inflection_points,ambiguous,Gibt es signifikante Änderungen im systolischen Blutdruck des Patienten in den letzten Monaten?
+bp_inflection_points,ambiguous,Irgendwelche Auffälligkeiten im Blutdruckverlauf?
+bp_inflection_points,ambiguous,Sind Änderungen im diastolischen Blutdrucktrend des Patienten erkennbar?
+bp_inflection_points,ambiguous,Welche Trendänderungen sind im systolischen Blutdruck des Patienten erkennbar?
